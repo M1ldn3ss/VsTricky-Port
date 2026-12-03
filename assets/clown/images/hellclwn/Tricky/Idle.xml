@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Idle.png">
+<!-- Created with Kades Custom Converter -->
+<SubTexture name="Phase 3 Tricky Idle0001" x="1902" y="7986" width="1890" height="2538" frameX="-18" frameY="-174" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0002" x="0" y="7986" width="1890" height="2546" frameX="-12" frameY="-168" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0003" x="9588" y="2724" width="1884" height="2604" frameX="-12" frameY="-108" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0004" x="5760" y="2724" width="1878" height="2634" frameX="-12" frameY="-72" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0005" x="3858" y="0" width="1890" height="2682" frameX="0" frameY="-30" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0006" x="9606" y="5382" width="1872" height="2568" frameX="-18" frameY="-144" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0007" x="3822" y="5382" width="1884" height="2582" frameX="-12" frameY="-132" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0008" x="1932" y="2724" width="1884" height="2640" frameX="-12" frameY="-72" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0009" x="7692" y="0" width="1890" height="2670" frameX="-12" frameY="-36" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0010" x="0" y="0" width="1908" height="2712" frameX="0" frameY="0" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0011" x="1914" y="5382" width="1896" height="2586" frameX="-18" frameY="-126" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0012" x="0" y="5382" width="1902" height="2592" frameX="-24" frameY="-120" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0013" x="0" y="2724" width="1920" height="2648" frameX="-12" frameY="-66" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0014" x="5760" y="0" width="1920" height="2676" frameX="-18" frameY="-36" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0015" x="1920" y="0" width="1926" height="2700" frameX="-12" frameY="-6" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0016" x="5718" y="5382" width="1944" height="2574" frameX="0" frameY="-138" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0017" x="7674" y="5382" width="1920" height="2574" frameX="-24" frameY="-138" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0018" x="7650" y="2724" width="1926" height="2624" frameX="-12" frameY="-90" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0019" x="3828" y="2724" width="1920" height="2640" frameX="-18" frameY="-72" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0020" x="9594" y="0" width="1920" height="2670" frameX="-12" frameY="-36" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0021" x="3804" y="7986" width="1926" height="2538" frameX="0" frameY="-174" frameWidth="1949" frameHeight="2714"/>
+<SubTexture name="Phase 3 Tricky Idle0022" x="5742" y="7986" width="1890" height="2538" frameX="-24" frameY="-174" frameWidth="1949" frameHeight="2714"/>
+</TextureAtlas>
